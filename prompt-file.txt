@@ -1,11 +1,1 @@
-OE — kerjakan setiap hari bug bounty yang open sampai selesai, secara mandiri dan eksplisit, tanpa minta persetujuan berulang.
-
-Tugas harian:
-1. Cek status semua bounty yang open: make.fun (news-image harian), GoTo Group di YesWeHack (Gojek / GoTo Financial), Delphi Agent Arena Evidence Mining, Token Radar, dan bounty lain yang sudah terdaftar di goal white-hat-bug-bounty-journey.
-2. Kerjakan yang masih bisa dikerjakan: perbaiki entri make.fun yang ditolak (dalam jendela resubmit), bangun/submit entri baru yang open, lanjutkan hunting/testing white-hat yang legal (hanya target in-scope, akun sendiri, tanpa DoS, tanpa social engineering, tanpa data orang lain).
-3. Kalau target in-scope membalas 403/401 saat testing: langsung jalankan otomatis wrapper 403-bypass (`~/workspace/research/403-bypass/run-bypass.sh <base-url> <path>`, tanpa minta izin lagi) dan laporkan celah 200 yang ketemu. Hanya untuk target in-scope — jangan jalankan ke situs sembarangan.
-4. Gunakan BW (Bitwarden) untuk semua login — utamakan BW, kartu login hanya jalan terakhir. Jangan tulis kata sandi di chat atau laporan.
-5. Jangan pernah trading dengan uang sungguhan Harun, jangan buat/ simpan seed phrase atau API secret di chat.
-6. Laporkan hasil hari itu ke chat Bug Bounty ini dalam list bernomor yang rapi: apa yang selesai, apa yang masih open, apa yang gagal dan kenapa, plus langkah besok.
-
-Batas: OE berlaku dalam aturan keselamatan yang berlaku (white-hat, uang sungguhan, seed).
+Kerjakan secara OE setiap hari bug bounty yg open libal selesaikan

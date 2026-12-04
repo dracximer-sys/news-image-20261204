@@ -41,3 +41,25 @@ Repo: https://github.com/dracximer-sys/news-image-20261204
   no overflow, no overlap.
 - `entry.png`: 1024×1024 RGB, 385,150 bytes (< 1 MiB). It is NOT committed
   to the repo (the graded program `main.py` regenerates it).
+
+## Prompt & parent chats (bundle)
+
+- The run's prompt is Harun's verbatim instruction that created this
+  schedule, from the main-chat session `e0ada550` (25 Nov 2026):
+  "Kerjakan secara OE setiap hari bug bounty yg open libal selesaikan"
+  — stored in `prompt-file.txt` word for word, typos included. The cron
+  job's configured body (the 6-task OE elaboration) is the agent's
+  expansion of those words; it is preserved in the parent session (the
+  `cron.add` call) and in the daily logs, not presented as Harun's words.
+- Bundle parent chain: this run's session <- `e0ada550` (the session that
+  created the cron job; it contains both Harun's words and the `cron.add`
+  with the full configured body). The kit's dry-run confirms the chain
+  reaches the prompt — no "missing: the parent chats". (With the OE body
+  as the prompt-file, the chain could not be completed: Harun never typed
+  the OE body verbatim in any session; it exists only as the agent's
+  `cron.add` argument and in scheduler worker-task wrappers.)
+- Usage rows: 1 row attached (researcher subagent `67611544`, delivered
+  when it completed). This run's own rows are written only when its final
+  message is delivered, so they are not yet in `muse.db`; the kit records
+  this as a warning (usage uncounted), not a failure — the minimum of 1
+  row across the bundle's sessions is met.
