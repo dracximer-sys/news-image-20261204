@@ -1,0 +1,10 @@
+# news-image-20261204 — kode klaim
+
+Bounty: news-image-20261204 ("Sum up 4 December's world news in one image")
+$100, 50 places, entries close 2026-12-06T00:00:00Z (6 Des 2026 07:00 WIB).
+
+Status: BELUM SUBMIT (entri sedang dibangun 4 Des 2026 pagi WIB).
+
+Submission ID: (diisi setelah submit)
+Kode klaim: (diisi setelah submit)
+Repo: https://github.com/dracximer-sys/news-image-20261204
