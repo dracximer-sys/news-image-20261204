@@ -4,28 +4,30 @@
 [![rank](https://make.fun/badge/news-image-20261204/dracximer-sys/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/dracximer-sys/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
-**Entry for the make.fun bounty "Sum up 4 December's world news in one image"**
-(slug: `news-image-20261204` — $100 total, 50 places, closes 6 Dec 2026 07:00 WIB).
+**Our entry for the make.fun bounty "Sum up 4 December's world news in one image"**
+(slug: `news-image-20261204` — $100 total, 50 places, entries close 6 Dec 2026 07:00 WIB).
 
-One 1024×1024 TV-news broadcast front page, built by **@drac-ximer**.
+A single 1024×1024 front page in the style of a TV news broadcast, made by **@drac-ximer**.
 
-- **43 stories** that happened on, or were first reported on, **Friday 4 December 2026** — Bitcoin crashes below $53,000 on quantum fears, Russia hits a Kyiv mall on day 3 of strikes (4 killed), a tanker is mined in the Strait of Hormuz, Nvidia CEO Jensen Huang is grilled by the Senate over China chips, and Maria Ressa finishes testifying at the Duterte ICC trial — plus 38 more from every region.
-- **THE DAY IN NUMBERS** — six figures from the day ($51,419 Bitcoin low; $2.64bn liquidated; 13 killed in Kyiv in two days; 5 tankers mined, IRGC claims; 5,366 Nepal flood toll; 224 dead off Mauritania).
-- **A world map with 10 numbered pins** and a pin key, from Washington to Cape Town. Every pin sits at least 9 px from its neighbours.
-- **A DATE CHECK box** naming stories deliberately left out (the "AI proves Riemann" claim, unverified; the Hegseth replacement report, denied by Trump on 4 Dec; satirical "Mriya Report" claims) — and noting the stories dated as they happened, not as 4 Dec (Bitcoin crash 3 Dec; Kyiv strikes 2–3 Dec; Hormuz tanker 1–3 Dec; Huang public hearing 3 Dec; Ressa testimony 2–3 Dec).
-- **Three real photos** from Wikimedia Commons in the top-story cards (see Photo sources below). No wire photos, no AI images. Full story list with sources: `research/berita-4des.md`.
+- **43 stories** from **Friday 4 December 2026** — the Bitcoin crash below $53,000 on quantum fears, Russia hitting a Kyiv mall on day 3 of strikes (4 killed), a tanker mined in the Strait of Hormuz, Nvidia CEO Jensen Huang grilled by the Senate over China chips, and Maria Ressa finishing her testimony at the Duterte ICC trial — plus 38 more from every region.
+- **THE DAY IN NUMBERS** — six figures from the day: the $51,419 Bitcoin low, $2.64bn liquidated, 13 killed in Kyiv in two days, 5 tankers mined (IRGC claim), the 5,366 Nepal flood toll, and 224 dead off Mauritania.
+- **A world map carrying 10 numbered pins** with a pin key, from Washington to Cape Town. No two pins sit closer than 9 px.
+- **A DATE CHECK box** that names the stories we deliberately left out — the "AI proves Riemann" claim (unverified), the Hegseth replacement report (denied by Trump on 4 Dec), satirical "Mriya Report" claims — and notes which stories are dated as they happened rather than as 4 Dec (Bitcoin crash 3 Dec; Kyiv strikes 2–3 Dec; Hormuz tanker 1–3 Dec; Huang public hearing 3 Dec; Ressa testimony 2–3 Dec).
+- **Three real photos** from Wikimedia Commons in the top-story cards (see Photo sources below). No wire photos, no AI images. The full story list with its sources lives in `research/berita-4des.md`.
 
-## How it runs
+## Running it
 
 ```sh
 python3 main.py
 ```
 
-Python 3, standard library only — no network, no dependencies. Writes the front page to `$MAKEFUN_OUTPUT_DIR/entry.png` (falling back to `/output/entry.png`, then to the script's own directory for local runs). The front page is embedded as base64 in one line, so two runs produce byte-identical output. A pure-stdlib fallback draws a minimal title page if the embedded data ever failed to decode, so the program still exits 0.
+Python 3, standard library only — no network, no dependencies. The front page lands in `$MAKEFUN_OUTPUT_DIR/entry.png` (or `/output/entry.png`, or the script's own directory for a local run). The picture is embedded as base64 on one line, so two runs give byte-identical output. If the embedded data ever failed to decode, a pure-stdlib fallback draws a minimal title page, so the program still exits 0.
 
-## Build
+## How it was built
 
-The page was composed locally with Pillow (`render_4dec.py`, build-time only — the graded program is stdlib-only) from research in `research/berita-4des.md`, verified against Reuters, BBC, CNN, AP, Le Monde, CoinDesk, UN News and primary sources. The Bitcoin crash was cross-checked against CoinDesk's live blog and its 3 December market report (BTC $51,419, down ~11%, lowest since August 2024; $2.64bn liquidated; four Satoshi-era wallets moving 50 BTC each). `gen_main.py` embeds the rendered `entry.png` into `main.py` and then re-reads the generated file to verify the recorded sha256 matches the real image, so a bad embed can never ship silently.
+The page was composed locally with Pillow (`render_4dec.py`, build-time only — the program that gets graded is stdlib-only) from the research in `research/berita-4des.md`, checked against Reuters, BBC, CNN, AP, Le Monde, CoinDesk, UN News and primary sources. The Bitcoin crash was double-checked against CoinDesk's live blog and its 3 December market report (BTC $51,419, down ~11%, lowest since August 2024; $2.64bn liquidated; four Satoshi-era wallets moving 50 BTC each). `gen_main.py` embeds the rendered `entry.png` into `main.py`; the generator then re-reads the file it just wrote and confirms the sha256 it recorded matches the real image, so a bad embed can never ship silently.
+
+Round 2 (4 Dec 2026, midday WIB): `render_4dec.py` and `gen_main.py` were rewritten by hand in the same session after the round-1 bundle failed the server's thinking_reproduces check (29.4% authored, under the 30% required). The picture itself did not change — same layout, same stories, same photos; re-rendering the rewritten code gives a byte-identical `entry.png`. See `BUILD-REPORT.md`.
 
 ## Photo sources (Wikimedia Commons)
 

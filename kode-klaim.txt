@@ -3,8 +3,13 @@
 Bounty: news-image-20261204 ("Sum up 4 December's world news in one image")
 $100, 50 places, entries close 2026-12-06T00:00:00Z (6 Des 2026 07:00 WIB).
 
-Status: BELUM SUBMIT (entri sedang dibangun 4 Des 2026 pagi WIB).
+Status: SUBMITTED 4 Des 2026 10:27 WIB (server 2026-12-04T03:27:35Z).
 
-Submission ID: (diisi setelah submit)
-Kode klaim: (diisi setelah submit)
+Submission ID: 01a23f17-d18a-7684-9cb5-62d204c1be2f
+Kode klaim: AF-SNV20-Z9ZVK-QD1EN-P0V8E
 Repo: https://github.com/dracximer-sys/news-image-20261204
+Commit: 7bfba075a5bfbd65e5097f51c67bea489dc11ab9
+Judul: The World Today — 4 December 2026
+Bundle: bundle-4dec.tar.gz (2.937.144 byte, sha256 1051ca24e2829bac4c6ff45e5aa37b83a7482ea9fa44edf132c9542905c24951)
+Wallet payout: 21hkgG9aH4HKh9chUbp71dgpY2HidL1gnekpJgpjg1sW
+Final: grading berjalan; hasil final menyusul (tutup entri 6 Des 2026 07:00 WIB).
